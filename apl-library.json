@@ -1,0 +1,20 @@
+{
+  "name": "spandrel_extra_arches",
+  "package": "spandrel_extra_arches",
+  "version": "1.0.0",
+  "title": "مكتبة spandrel_extra_arches — مكتبة spandrel_extra_arches للغة APL للغة APL",
+  "description": "مكتبة spandrel_extra_arches للغة APL. كلمات عربية للغة APL تلف حزمة spandrel_extra_arches.",
+  "entry": "spandrel_extra_arches_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spandrel_extra_arches"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spandrel_extra_arches"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spandrel_extra_arches"
+}
