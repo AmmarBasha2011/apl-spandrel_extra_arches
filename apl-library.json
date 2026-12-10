@@ -3,7 +3,7 @@
  "package": "spandrel_extra_arches",
  "version": "1.0.0",
  "title": "مكتبة spandrel_extra_arches للغة APL",
- "description": "مكتبة spandrel_extra_arches للغة APL. كلمات عربية للغة APL تلف حزمة spandrel_extra_arches.",
+ "description": "بنى نماذج إضافية للتحميل التلقائي بأسماء عربية: المعماريات والأوزان.",
  "entry": "spandrel_extra_arches_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
