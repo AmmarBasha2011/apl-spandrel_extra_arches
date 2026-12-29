@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة spandrel_extra_arches للغة APL
 
 مكتبة spandrel_extra_arches للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spandrel_extra_arches`.
